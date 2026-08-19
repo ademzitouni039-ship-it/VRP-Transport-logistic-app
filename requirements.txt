@@ -1,0 +1,6 @@
+pandas
+openpyxl
+ortools
+folium
+streamlit
+streamlit-folium
